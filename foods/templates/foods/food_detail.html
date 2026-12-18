@@ -1,0 +1,23 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Details</title>
+</head>
+<body>
+    <h1>Food Details</h1>
+    <h2>{{food.name}}</h2>
+    <p>category: {{ food.category }}</p>
+    <p>description: {{ food.description }}</p>
+    <p>Price: {{ food.price }}</p>
+    <p>food_type: {{ food.food_type }}</p>
+    <p>Availability: {{ food.availability }}</p>
+
+    <a href="{% url 'food_list' %}">Back to food List</a>
+
+</body>
+</html>
+

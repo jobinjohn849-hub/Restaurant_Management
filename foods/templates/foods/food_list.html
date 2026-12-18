@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Management System</title>
+</head>
+<body>
+
+    <h1>Restaurant Management System</h1>
+     <nav>
+        <a href="{% url 'food_create'%}">Add Foods</a>
+
+     </nav>
+     <hr>
+    <h2>Food List</h2>
+
+    {% for food in foods %}
+
+    <h3>{{food.name}}</h3>
+    <p>Author:{{food.category}}</p>
+    <p>Genre:{{food.description}}</p>
+    <p>price:{{food.price}}</p>
+    <p>food_type:{{food.food_type}}</p>
+    <p>availability:{{food.availability}}</p>
+
+    <a href="{% url 'food_detail' food.id %}">Views Details</a>
+    <a href="{% url 'food_update' food.id %}">Edit</a>
+    <a href="{% url 'food_delete' food.id %}">Delete</a>
+
+    {% empty %}
+
+         <p>No Food available.</p>
+
+    {% endfor %}
+
+    
+    
+</body>
+</html>
